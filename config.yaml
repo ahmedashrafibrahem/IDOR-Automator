@@ -1,0 +1,21 @@
+# IDOR Automator Configuration
+
+general:
+  timeout: 10
+  user_agent: "IDOR-Automator/1.0"
+  max_retries: 3
+  proxies: {}  # Example: {"http": "http://127.0.0.1:8080", "https": "http://127.0.0.1:8080"}
+
+logging:
+  level: "INFO"
+  file: "logs/IDOR_automator.log"
+  save_raw_requests: true
+  save_raw_responses: true
+
+detection:
+  similarity_threshold: 0.95  # 95% similarity might indicate same page
+  exclude_params: ["lang", "locale"]
+
+reporting:
+  format: "pdf"  # pdf or html
+  output_dir: "reports"

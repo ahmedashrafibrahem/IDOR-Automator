@@ -1,0 +1,9 @@
+requests
+httpx
+beautifulsoup4
+python-Levenshtein
+numpy
+cryptography
+rich
+reportlab
+PyYAML
